@@ -6,9 +6,9 @@ Most of my work is around **autonomous systems, perception, deep learning, and r
 
 ## What I'm working on
 
-### HTU Formula Student — Autonomous Department Lead
+### HTU Formula Student — Autonomous Department Technical Lead
 
-I lead the autonomous systems department at **HTU Racing**, working primarily on perception and localization for a Formula Student Driverless vehicle.
+I am the technical director of the autonomous systems department at **HTU Racing**, working primarily on perception and localization for a Formula Student Driverless vehicle.
 
 My work includes:
 
