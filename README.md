@@ -1,4 +1,4 @@
-# Omar Al Madani
+# Omar Almadani
 
 Computer vision and robotics engineer in training, currently studying at Al-Hussein Technical University and graduating in September 2027.
 
@@ -6,11 +6,11 @@ Most of my work is around **autonomous systems, perception, deep learning, and r
 
 ## What I'm working on
 
-### HTU Formula Student — Autonomous Department Technical Lead
+### HTU Formula Student — Autonomous Department Lead
 
-I am the technical director of the autonomous systems department at **HTU Racing**, working primarily on perception and localization for a Formula Student Driverless vehicle.
+I am the lead of the autonomous systems department at **HTU Racing**, leading the team and working primarily on perception and localization for a Formula Student Driverless vehicle.
 
-My work includes:
+My technical work includes:
 
 * ROS 2 perception and localization pipelines
 * Cone detection using YOLO with TensorRT inference
